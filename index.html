@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>박규태 포트폴리오</title>
+<meta name="claude:search" content="A one-page Korean portfolio site with four sections: introduction, strengths, project cards and contact links. It uses a calm slate-blue and warm gray palette with rounded white cards, and adapts to phone screens. Also known as a personal resume page or career profile.">
+
+<style>
+  :root { --bg:#f6f5f2; --card:#fff; --ink:#2b3036; --sub:#6f7780; --main:#5a7690; --soft:#e8eef3; --line:#e6e4df; }
+  * { box-sizing:border-box; margin:0; }
+  body { font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif; background:var(--bg); color:var(--ink); line-height:1.7; }
+  header { background:linear-gradient(135deg,#5a7690,#7f98a8); color:#fff; padding:56px 20px 64px; text-align:center; }
+  header h1 { font-size:2rem; }
+  header p { opacity:.92; margin-top:8px; }
+  nav { position:sticky; top:0; background:#fff; border-bottom:1px solid var(--line); display:flex; justify-content:center; gap:24px; padding:12px; z-index:5; }
+  nav a { color:var(--ink); text-decoration:none; font-weight:bold; font-size:.95rem; }
+  nav a:hover { color:var(--main); }
+  main { max-width:960px; margin:0 auto; padding:24px 20px 60px; }
+  section { margin-top:40px; }
+  h2 { font-size:1.3rem; margin-bottom:16px; }
+  .box { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:22px; }
+  .tags { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
+  .tag { background:var(--soft); color:var(--main); padding:4px 12px; border-radius:999px; font-size:.85rem; font-weight:bold; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
+  .strength h3, .proj h3 { font-size:1.02rem; margin-bottom:6px; }
+  .strength p { color:var(--sub); font-size:.92rem; }
+  ul.list { padding-left:18px; color:var(--sub); font-size:.9rem; margin-top:6px; }
+  .proj .day { background:var(--main); color:#fff; border-radius:999px; padding:2px 12px; font-size:.78rem; font-weight:bold; display:inline-block; margin-bottom:6px; }
+  .proj .one { font-size:.92rem; }
+  .proj .out { margin-top:10px; font-size:.85rem; color:var(--main); font-weight:bold; }
+  .project { border:2px dashed #c5d3de; background:#fafbfc; text-align:center; min-height:150px; display:flex; flex-direction:column; justify-content:center; align-items:center; gap:6px; }
+  .project .day { background:#aebccb; color:#fff; border-radius:999px; padding:2px 12px; font-size:.78rem; font-weight:bold; }
+  .project h3 { color:var(--sub); font-size:1rem; }
+  .project p { color:var(--sub); font-size:.85rem; }
+  .note { color:var(--sub); font-size:.82rem; margin-top:14px; }
+  .contact li { list-style:none; padding:6px 0; border-bottom:1px solid var(--line); }
+  .contact li:last-child { border:0; }
+  .contact a { color:var(--main); text-decoration:none; word-break:break-all; }
+  .contact a:hover { text-decoration:underline; }
+  .contact b { display:inline-block; width:80px; color:var(--sub); }
+  @media (max-width:600px) {
+    header { padding:36px 16px 44px; }
+    header h1 { font-size:1.5rem; }
+    header p { font-size:.95rem; }
+    nav { gap:14px; padding:10px 8px; flex-wrap:wrap; }
+    nav a { font-size:.88rem; }
+    main { padding:8px 14px 40px; }
+    section { margin-top:28px; }
+    .box { padding:16px; }
+    .grid { grid-template-columns:1fr; gap:12px; }
+    .project { min-height:120px; }
+    .contact b { display:block; width:auto; }
+  }
+  footer { text-align:center; color:var(--sub); font-size:.85rem; padding:24px; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>안녕하세요, 박규태입니다</h1>
+  <p>미국 시장을 조사하고 AI로 일을 빠르게 해내는 해외영업 지원자</p>
+</header>
+
+<nav>
+  <a href="#intro">소개</a>
+  <a href="#strength">강점</a>
+  <a href="#projects">프로젝트</a>
+  <a href="#contact">연락처</a>
+</nav>
+
+<main>
+
+  <section id="intro">
+    <h2>👋 소개</h2>
+    <div class="box">
+      <p>경영학을 공부했고, 미국 시장과 K-뷰티에 꾸준히 관심을 두고 있습니다. 해외영업에 필요한 시장조사, 영문 메일, 수출 서류, 제품 발표를 직접 해 보며 준비해 왔습니다. 지금은 AI를 배우며 이 일들을 더 빠르고 정확하게 하는 방법을 익히는 중입니다.</p>
+      <div class="tags">
+        <span class="tag">희망 직무: 해외영업 (미국)</span>
+        <span class="tag">희망 산업: 뷰티·화장품</span>
+        <span class="tag">AI 활용 학습 중</span>
+      </div>
+      <ul class="list">
+        <li>관심 분야: 글쓰기·문서 정리, 웹페이지 만들기, 업무 자동화</li>
+        <li>평택대학교 졸업 (2026.02)</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="strength">
+    <h2>💪 강점</h2>
+    <div class="grid">
+      <div class="box strength"><h3>① 글로벌 감각</h3>
+        <p>외국어와 해외 문화, 외국인과의 교류를 즐깁니다.</p>
+        <ul class="list"><li>토익 900점 · 오픽 IH</li><li>언어교환 동아리 2곳(영어·일본어)</li><li>미군과 함께하는 실용영어 프로그램</li></ul></div>
+      <div class="box strength"><h3>② 소통</h3>
+        <p>상대가 편하게 느끼는 대화법을 꾸준히 공부합니다.</p>
+        <ul class="list"><li>교내 연합동아리 회장</li><li>신입 아르바이트생 5명 교육</li><li>바이어 전화영어·롤플레잉 실습</li></ul></div>
+      <div class="box strength"><h3>③ 성실함</h3>
+        <p>맡은 일은 마감까지 빠짐없이 끝냅니다.</p>
+        <ul class="list"><li>해외영업 직무 교육 6개 완주</li><li>편의점 아르바이트 3년 이상</li></ul></div>
+      <div class="box strength"><h3>④ AI 활용</h3>
+        <p>조사와 문서 작업 시간을 AI로 줄입니다.</p>
+        <ul class="list"><li>Claude로 미국 뷰티 바이어 조사</li><li>AI 리서치·오피스 자동화 특강 수료</li></ul></div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>🗂 프로젝트</h2>
+    <div class="grid">
+
+      <div class="box proj"><span class="day">미국 · Anua</span>
+        <h3>Anua 토너 미국 해외영업</h3>
+        <p class="one">Claude로 미국 뷰티 바이어를 찾고 영업 메일까지 작성했습니다.</p>
+        <ul class="list">
+          <li>Walmart·Costco·Ulta·Amazon·Target 후보 조사</li>
+          <li>Walmart 대상 영문·국문 메일 작성</li>
+          <li>결과: 조장으로서 팀과 함께 직무별 우수자 선정</li>
+        </ul>
+        <p class="out">산출물 링크: (추가 예정)</p></div>
+
+      <div class="box proj"><span class="day">미국 · 시장조사</span>
+        <h3>뉴룩 미국 진출 마케팅 전략</h3>
+        <p class="one">뉴욕 텍스처드 헤어 케어 시장의 소비자와 시장을 분석했습니다.</p>
+        <ul class="list">
+          <li>소비자 의견(VoC)과 살롱·스타일리스트 분석</li>
+          <li>기능성·개인화·프리미엄 트렌드 기반 인사이트 도출</li>
+        </ul>
+        <p class="out">산출물 링크: (추가 예정)</p></div>
+
+      <div class="box proj"><span class="day">미국 · 실무 체험</span>
+        <h3>COSRX · MEDICUBE 미국 영업 실무</h3>
+        <p class="one">신규 거래처 발굴부터 수주 입력까지 전 과정을 연습했습니다.</p>
+        <ul class="list">
+          <li>Ulta Beauty·Nordstrom 대상 영문 메일</li>
+          <li>수출 서류(PI·CI·PL) 작성</li>
+          <li>미국 시장 분석과 판매 전략 발표 자료 제작</li>
+        </ul>
+        <p class="out">산출물 링크: (추가 예정)</p></div>
+
+      <div class="box project"><span class="day">다음 목표</span><h3>새 프로젝트 (준비 중)</h3><p>앞으로 만들 작품이 들어갈 자리</p></div>
+    </div>
+    <p class="note">그 밖의 경험: 일본 시장 영업 실습 2건(COSMAX·LANEIGE), 졸업논문 「스마트모빌리티 기업의 글로벌 시장 진출 전략」. 위 프로젝트에 나오는 기업과 제품은 교육 과정 속 가상 실습 상황입니다.</p>
+  </section>
+
+  <section id="contact">
+    <h2>📬 연락처</h2>
+    <div class="box">
+      <ul class="contact">
+        <li><b>이메일</b> <a href="mailto:a01042288981@gmail.com">a01042288981@gmail.com</a></li>
+        <li><b>GitHub</b> <a href="https://github.com/mintchoco145" target="_blank" rel="noopener">github.com/mintchoco145</a></li>
+        <li><b>블로그</b> <a href="https://blog.naver.com/pkrrbxo00" target="_blank" rel="noopener">blog.naver.com/pkrrbxo00</a></li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer>© 2026 박규태 · 초안</footer>
+</body>
+</html>
